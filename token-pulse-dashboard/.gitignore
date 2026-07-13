@@ -1,0 +1,12 @@
+.superpowers/
+.agents/
+node_modules/
+dist/
+outputs/
+work/
+.env
+.env.*
+!.env.example
+.usage-connections.json
+.usage-environment.json
+*.log

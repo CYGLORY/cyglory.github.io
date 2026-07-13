@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#192331" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="stylesheet" href="/login.css" />
+    <title>登录 · Token Pulse</title>
+  </head>
+  <body>
+    <main class="login-shell">
+      <section class="login-panel" aria-labelledby="login-title">
+        <div class="login-brand"><span aria-hidden="true">TP</span><strong>Token Pulse</strong></div>
+        <div class="login-heading">
+          <h1 id="login-title">访问看板</h1>
+          <p>请输入访问密码</p>
+        </div>
+        <form id="login-form">
+          <label>
+            <span>访问密码</span>
+            <input id="password" name="password" type="password" required maxlength="200" autocomplete="current-password" autofocus />
+          </label>
+          <div id="login-error" class="login-error" role="alert" hidden></div>
+          <button type="submit">登录</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="/login.js?v=1"></script>
+  </body>
+</html>
